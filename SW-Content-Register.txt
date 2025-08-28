@@ -1,0 +1,19 @@
+Release Name:           dm-ble-throughput-measurement-rt1170
+Release Version:        1.0
+Outgoing License:       LA_OPT_Online Code Hosting NXP_Software_License - v1.3 December 2024  
+License in File:        Licence.txt
+Description:            This application demonstrates BLE Throughput measurement on RT1170 using wireless module IW612.
+Release location:       https://github.com/nxp-appcodehub/dm-ble-throughput-measurement-rt1170
+Origin:                 NXP (BSD-3-clause)
+                        NXP (MIT)
+                        ARM CMSIS V5.9.0 (Apache-2.0) -https://github.com/ARM-software/CMSIS_5/releases/tag/5.9.0
+                        freertos-kernel V11.0.1 (MIT) - https://github.com/FreeRTOS/FreeRTOS-Kernel
+                        lwIP 2024-02-19, (BSD-3-Clause) - http://savannah.nongnu.org/projects/lwip
+                        Wi-Fi module Tx power limits v1.0.0 Murata Manufacturing Co., LTD (BSD-3-clause)
+                        bt_ble_hoststack 20.11.0 (LA_OPT_Online Code Hosting - v1.3 December 2024)
+                        littlefs 2.9.1 (BSD-3-Clause) -  https://github.com/littlefs-project/littlefs 
+                        edgefast_bluetooth 1.5.0 (BSD-3-Clause, Apache-2.0) -https://github.com/zephyrproject-rtos/zephyr/tree/v2.6-branch/subsys/bluetooth
+                        Fatfs R0.15 (BSD-3-clause) - http://elm-chan.org/fsw/ff/00index_e.html 
+                        Mbed TLS 2.28.8 (Apache-2.0) -  https://github.com/Mbed-TLS/mbedtls/releases/tag/v2.28.3
+ 		
+				
