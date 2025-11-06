@@ -21,7 +21,7 @@ This application demonstrates BLE Throughput measurement on RT1170 using wireles
 ## 1. Software<a name="step1"></a>
 - [MCUXpresso 11.10.0 or newer.](https://nxp.com/mcuxpresso)
 - [MCUXpresso for VScode 1.5.61 or newer](https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/general-purpose-mcus/lpc800-arm-cortex-m0-plus-/mcuxpresso-for-visual-studio-code:MCUXPRESSO-VSC?cid=wechat_iot_303216)
-- [SDK for MIMXRT1170-EVKB.](https://mcuxpresso.nxp.com/en/select)
+- [SDK Version 2.16.100 for MIMXRT1170-EVKB.](https://mcuxpresso.nxp.com/en/select)
 
 ## 2. Hardware<a name="step2"></a>
 - [MIMXRT1170-EVKB](https://www.nxp.com/design/design-center/development-boards-and-designs/i-mx-evaluation-and-development-boards/i-mx-rt1170-evaluation-kit:MIMXRT1170-EVKB)   
